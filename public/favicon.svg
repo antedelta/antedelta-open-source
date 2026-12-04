@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 816" role="img" aria-labelledby="title desc">
+  <title id="title">Ante Delta favicon</title>
+  <desc id="desc">Adaptive Ante Delta symbol for browser tabs.</desc>
+  <style>
+    .mark { fill: #121316; }
+    @media (prefers-color-scheme: dark) { .mark { fill: #F7F4EE; } }
+  </style>
+  <path class="mark" d="M 500 64 L 104 752 L 896 752 Z M 142 686 L 540 458 L 286 752 Z" fill-rule="evenodd"/>
+</svg>

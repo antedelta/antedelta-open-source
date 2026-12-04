@@ -1,0 +1,13 @@
+ANTE DELTA IMPLEMENTATION ASSETS
+
+Colors
+- Carbon: #121316
+- Ivory: #F7F4EE
+
+Usage
+- Use *-dark.svg on light surfaces.
+- Use *-light.svg on dark surfaces.
+- SVG wordmarks are converted to paths and have no font dependency.
+- favicon.svg adapts to the browser color scheme.
+- favicon.ico contains 16, 24, 32, 48 and 64 px images.
+- App icons use the approved dark rounded tile with the ivory symbol.
